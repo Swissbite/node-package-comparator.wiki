@@ -21,3 +21,6 @@ The update process should be done in a background task. It should be able to pau
 - Store filters
 - Notifications on new items in the filter or changes on stars
 - Search with user's github token (extend limited token capacity)
+
+# Demo
+Working on [npcjs.io](http://www.npcjs.io)
